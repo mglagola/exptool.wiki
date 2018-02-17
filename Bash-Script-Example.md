@@ -1,8 +1,16 @@
-The following is a bash script to build iOS & Android production standalone apps.
+The following is a sequence of bash commands that, when executed in sequence, will automate your expo iOS and Android standalone app builds and deployments.
 
-You can run this script on your local machine, or ideally, **translate these commands to your continuous-integration/continuous-deployment service**. This script is meant to be ran in the same directory as your expo project.
+You can run these commands on your local machine, or ideally, **translate these commands to your continuous-integration/continuous-deployment service**. These commands are written to be ran in the same directory as your expo project.
 
-**Note** the script uses some env variables (`EXPO_USERNAME` & `EXPO_PASSWORD`) which you can either replace with raw values within the script or set the values within your environment (recommended).
+This is meant to be a guide, so customize it to fit your automation needs!
+
+#### Prerequisites / Notes
+
+* This example assumes you have [exp](https://docs.expo.io/versions/latest/guides/exp-cli.html) and [fastlane](https://fastlane.tools) installed and understand how to use them.
+* Be conscious of env variables along the way.
+* If you decide to use [fastlane](https://fastlane.tools), the `fastlane deliver` command will only work on macOS.
+
+#### Example
 
 ```bash
 # Exptool will exit with non-zero statuses when a certain command fails.
