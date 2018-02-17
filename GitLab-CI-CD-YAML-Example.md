@@ -1,4 +1,4 @@
-The following yaml uses [exp](https://docs.expo.io/versions/latest/guides/exp-cli.html) and [fastlane](https://fastlane.tools). The script is setup so:
+The following yaml uses [exp](https://docs.expo.io/versions/latest/guides/exp-cli.html) and [fastlane](https://fastlane.tools). The yaml is setup so:
 
 * Every push to master builds dependencies.
 * Every new git tag builds and publishes standalone apps to google play or itunes connect.
