@@ -1,6 +1,6 @@
 The following is a sequence of bash commands that, when executed in sequence, will automate your expo iOS and Android standalone app builds and deployments.
 
-You can run these commands on your local machine, or ideally, **translate these commands to your continuous-integration/continuous-deployment service**. These commands are written to be ran in the same directory as your expo project.
+You can run this script on your local machine, or ideally, **translate these commands to your continuous-integration/continuous-deployment service**. This script is written to be ran in the same directory as your expo project.
 
 This is meant to be a guide, so customize it to fit your automation needs!
 
