@@ -1,6 +1,6 @@
 **Last update:** 03/19/2018
 
-Due to recent changes/additions to [exp](https://docs.expo.io/versions/latest/guides/exp-cli.html), some `exptool` commands have been deprecated. The full list is below, along with recommended `exp` alternative:
+Due to [recent](https://github.com/expo/exp/pull/102) [additions](https://github.com/expo/exp/pull/103) to [exp](https://docs.expo.io/versions/latest/guides/exp-cli.html), some `exptool` commands have been deprecated. The full list is below, along with recommended `exp` alternative:
 
 * `exptool check:status` - This is no longer needed as `exp build:{ios|android}` will return non-zero status code when a build is already in progress (the exact purpose of `exptool check:status`).
 * `exptool wait:build` - This is no longer needed as `exp build:{ios|android}` is synchronous by default now!
